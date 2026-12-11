@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="Divyanshu Raj — builds AI products end-to-end, and ships them fast." src="assets/header-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="header-light.svg">
+  <img alt="Divyanshu Raj — builds AI products end-to-end, and ships them fast." src="header-dark.svg" width="100%">
 </picture>
  
 <p align="center">
@@ -44,7 +44,7 @@ Off the keyboard: chess, anchoring Mahotsav 2026, and winning the VCODE 2026 tec
  
 <br>
  
-## Featured games
+## Projects
  
 ### [Pratibha](https://github.com/084divyanshuraj/Pratibha) &nbsp;<sub>· winner, HacXLerate 2026</sub>
 Student-success intelligence platform: role-based portals for admins, faculty, placement officers and students, a decoupled risk radar, batch CSV ingestion, an intervention sandbox and a career what-if simulator.
@@ -60,7 +60,7 @@ A senior engineer that never sleeps: ingests your codebase, remembers past bugs,
  
 <br>
  
-## Quick games
+## More builds
  
 | Project | What it does | Demo |
 |---|---|:---:|

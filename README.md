@@ -73,7 +73,7 @@ A senior engineer that never sleeps: ingests your codebase, remembers past bugs,
  
 ## Pieces
  
-**Languages** &nbsp; Python · TypeScript · JavaScript · Java · C 
+**Languages** &nbsp; Python · TypeScript · JavaScript · Java · C  
 **Frontend** &nbsp; React · Next.js · Tailwind CSS  
 **Backend** &nbsp; Node.js · Express · FastAPI · Flask  
 **Data & AI** &nbsp; PostgreSQL · MongoDB · Firebase · Gemini · LightGBM · QLoRA fine-tuning  

@@ -1,67 +1,90 @@
-<div align="center">
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Divyanshu%20Raj&fontSize=60&fontColor=00ffea&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%2B%20AI%20Engineer&descAlignY=58&descSize=18" width="100%"/>
- 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00FFEA&center=true&vCenter=true&width=600&lines=1st+Place+%40+HacXLerate+2026+(KPMG);Paper+presented+%40+ICOIICS+2026+(IEEE);Shipping+AI+products+end-to-end;Open+to+SWE+Internships" alt="Typing SVG" />
- 
-<p>
-  <a href="https://084divyanshuraj.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=00ffea" /></a>
-  <a href="https://www.linkedin.com/in/divyanshuraj084"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=00ffea" /></a>
-  <a href="mailto:084divyanshuraj@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=00ffea" /></a>
-</p>
- 
-</div>
- 
-### > whoami
- 
-```
-3rd-year B.Tech CSE @ Vignan University (2024–2028)
-Web Developer Intern @ MeleteNova Solutions
-Web Master, VFSTR ACM Student Chapter · led LudusForge 2.0
-Anchored Mahotsav 2026 · 1st place, VCODE 2026 Technical Quiz
-```
- 
-### > highlights
- 
-- 🏆 **1st Place — byteXL HacXLerate 2026** (KPMG in India Challenge 4) with [Pratibha](https://github.com/084divyanshuraj/Pratibha)
-- 📄 **Research paper** — *AI-Based Congestion Prediction and Adaptive Traffic Management*, accepted & presented at ICOIICS 2026 (technically supported by IEEE)
-- 🛰️ **Smart India Hackathon 2026** — built [SatQuery AI](https://github.com/084divyanshuraj/SatQuery-AI-VLM) for ISRO SAC's problem statement
- 
----
- 
-### > featured_builds
- 
-**🏆 Pratibha** — AI student-success intelligence platform. Role-based portals (Admin, Faculty, Placement Officer, Student), a decoupled 2×2 risk radar, batch CSV ingestion, an intervention sandbox and a career what-if simulator. **Winner, HacXLerate 2026.**
-`React` `Node.js` `Express` `MongoDB` `FastAPI` `LightGBM` — [Live](https://pratibha-five.vercel.app/) · [Repo](https://github.com/084divyanshuraj/Pratibha)
- 
-**🛰️ SatQuery AI** — Agentic vision-language workstation for satellite earth observation. Turns Sentinel-1/2 SAR + optical rasters into conversational insights with verifiable bounding boxes, 3D WebGL elevation twins and auto-generated PDF dossiers. Fine-tuned Qwen2.5-VL-7B via 4-bit QLoRA.
-`Python` `FastAPI` `React` `Qwen2.5-VL` `QLoRA` `WebGL` — [Live](https://sat-query-ai-vlm.vercel.app) · [Repo](https://github.com/084divyanshuraj/SatQuery-AI-VLM)
- 
-**🦆 DevDuck AI** — AI developer ecosystem that ingests your whole codebase, remembers past bugs and acts as a 24/7 senior engineer: voice onboarding, architecture flowcharts, a smart terminal wrapper and a GitHub PR auto-reviewer. Built for Quackathon.
-`Next.js` `Python` `Parcle API` `TailwindCSS` `GitHub Actions` — [Live](https://dev-duck-ai.vercel.app/) · [Repo](https://github.com/084divyanshuraj/DevDuck-AI)
- 
----
- 
-### > more_projects
- 
-| Project | What it does | Stack | Links |
-|---|---|---|---|
-| ♟️ **Blunder Check** | Audits research dossiers like a chess engine — eval bar, blunders, missed moves, best-move checklists traced to source quotes. 6-hr solo build | `Next.js` `TypeScript` `Gemini` `Vitest` | [Live](https://blunder-check.vercel.app/) · [Repo](https://github.com/084divyanshuraj/Blunder-Check) |
-| 🎤 **DebateForge** | AI debate trainer — adversarial sparring that probes weaknesses in your reasoning. 8-hr solo build | `Next.js` `TypeScript` `Gemini` | [Live](https://debate-forge-one.vercel.app/) · [Repo](https://github.com/084divyanshuraj/DebateForge) |
-| 🏗️ **NEXORA** | EPC procurement & document intelligence for data-centre projects — RAG search, vendor proposal ranking, risk analytics (team build) | `React` `TypeScript` `FastAPI` `PostgreSQL` | [Repo](https://github.com/084divyanshuraj/NEXORA) |
-| 🛣️ **CivLens** | Gamified civic reporting — Gemini vision detects road damage from photos, predicts repair budgets. Solo build for Vibe2Ship | `Next.js` `Firebase` `Gemini` | [Live](https://civ-lens.vercel.app/) · [Repo](https://github.com/084divyanshuraj/CivLens) |
- 
-All 15+ projects on my [portfolio →](https://084divyanshuraj.github.io/Portfolio/)
- 
----
- 
-### > stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Divyanshu Raj — builds AI products end-to-end, and ships them fast." src="assets/header-dark.svg" width="100%">
+</picture>
  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,react,nextjs,nodejs,express,fastapi,flask,tailwind,mongodb,postgres,firebase,git,vercel&theme=dark" />
+  <a href="https://084divyanshuraj.github.io/Portfolio/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/divyanshuraj084"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:084divyanshuraj@gmail.com"><b>Email</b></a>
 </p>
  
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" width="100%"/>
-</div>
+<br>
+ 
+## Opening
+ 
+I'm a CSE undergrad at Vignan University who likes taking an idea from blank repo to live demo in a weekend — usually with an AI model doing something genuinely useful in the middle. Right now I'm a **Web Developer Intern at MeleteNova Solutions** and **Web Master of the VFSTR ACM Student Chapter**, where I led LudusForge 2.0.
+ 
+Off the keyboard: chess, anchoring Mahotsav 2026, and winning the VCODE 2026 technical quiz.
+ 
+<br>
+ 
+## Best moves
+ 
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🏆 1st place</h3>
+      <b>byteXL HacXLerate 2026</b><br>
+      KPMG in India Challenge 4, won with <a href="https://github.com/084divyanshuraj/Pratibha">Pratibha</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>📄 Paper</h3>
+      <b>ICOIICS 2026</b><br>
+      <i>AI-Based Congestion Prediction and Adaptive Traffic Management</i>, accepted &amp; presented (technically supported by IEEE)
+    </td>
+    <td width="33%" valign="top">
+      <h3>🛰️ SIH 2026</h3>
+      <b>ISRO SAC problem statement</b><br>
+      Built <a href="https://github.com/084divyanshuraj/SatQuery-AI-VLM">SatQuery AI</a>, a fine-tuned vision-language model for satellite data
+    </td>
+  </tr>
+</table>
+ 
+<br>
+ 
+## Featured games
+ 
+### [Pratibha](https://github.com/084divyanshuraj/Pratibha) &nbsp;<sub>· winner, HacXLerate 2026</sub>
+Student-success intelligence platform: role-based portals for admins, faculty, placement officers and students, a decoupled risk radar, batch CSV ingestion, an intervention sandbox and a career what-if simulator.
+<br><sub><code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>FastAPI</code> <code>LightGBM</code> &nbsp;→&nbsp; <a href="https://pratibha-five.vercel.app/">live</a></sub>
+ 
+### [SatQuery AI](https://github.com/084divyanshuraj/SatQuery-AI-VLM) &nbsp;<sub>· SIH 2026</sub>
+Ask questions about satellite imagery in plain language. Fuses Sentinel-1/2 SAR and optical rasters, answers with verifiable bounding boxes, renders 3D elevation twins and writes PDF reports. Qwen2.5-VL-7B fine-tuned with 4-bit QLoRA.
+<br><sub><code>Python</code> <code>FastAPI</code> <code>Qwen2.5-VL</code> <code>QLoRA</code> <code>React</code> <code>WebGL</code> &nbsp;→&nbsp; <a href="https://sat-query-ai-vlm.vercel.app">live</a></sub>
+ 
+### [DevDuck AI](https://github.com/084divyanshuraj/DevDuck-AI) &nbsp;<sub>· Quackathon</sub>
+A senior engineer that never sleeps: ingests your codebase, remembers past bugs, draws architecture flowcharts, wraps your terminal and auto-reviews GitHub PRs.
+<br><sub><code>Next.js</code> <code>Python</code> <code>Parcle API</code> <code>GitHub Actions</code> &nbsp;→&nbsp; <a href="https://dev-duck-ai.vercel.app/">live</a></sub>
+ 
+<br>
+ 
+## Quick games
+ 
+| Project | What it does | Demo |
+|---|---|:---:|
+| ♟️ [**Blunder Check**](https://github.com/084divyanshuraj/Blunder-Check) | Audits research like a chess engine: eval bar, blunders, missed moves — all traced to source quotes. *6-hour solo build.* | [live](https://blunder-check.vercel.app/) |
+| 🎤 [**DebateForge**](https://github.com/084divyanshuraj/DebateForge) | AI sparring partner that hunts for the weak spots in your arguments. *8-hour solo build.* | [live](https://debate-forge-one.vercel.app/) |
+| 🏗️ [**NEXORA**](https://github.com/084divyanshuraj/NEXORA) | Procurement intelligence for data-centre builds: RAG search, vendor ranking, risk analytics. *Team build.* | — |
+| 🛣️ [**CivLens**](https://github.com/084divyanshuraj/CivLens) | Snap a pothole, Gemini rates the damage and forecasts repair budgets. *Solo, Vibe2Ship.* | [live](https://civ-lens.vercel.app/) |
+ 
+<br>
+ 
+## Pieces
+ 
+**Languages** &nbsp; Python · TypeScript · JavaScript · Java · C++  
+**Frontend** &nbsp; React · Next.js · Tailwind CSS  
+**Backend** &nbsp; Node.js · Express · FastAPI · Flask  
+**Data & AI** &nbsp; PostgreSQL · MongoDB · Firebase · Gemini · LightGBM · QLoRA fine-tuning  
+**Shipping** &nbsp; Git · GitHub Actions · Vercel
+ 
+<br>
+ 
+---
+ 
+<p align="center">
+  <b>Open to SWE internships for 2027.</b><br>
+  Your move → <a href="mailto:084divyanshuraj@gmail.com">084divyanshuraj@gmail.com</a>
+</p>
  
